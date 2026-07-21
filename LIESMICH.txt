@@ -1,0 +1,72 @@
+OFS ModMenu - Trainer-Menue fuer Ore Factory Squad
+===================================================
+
+Ein Menue im Spiel (Taste F8) mit Reglern fuer Grabtempo, Grabgroesse,
+Geld/XP/Level, Laufgeschwindigkeit, Ausdauer und Behaeltergroesse.
+
+
+INSTALLATION
+------------
+
+1. MelonLoader installieren (einmalig):
+   https://github.com/LavaGang/MelonLoader/releases
+   Installer starten, "Ore Factory Squad.exe" auswaehlen, Version 0.7.3
+   oder neuer, ARCHITECTURE x64. Auf "INSTALL" klicken.
+
+2. Das Spiel EINMAL starten und wieder beenden.
+   MelonLoader erzeugt dabei die noetigen Dateien. Der erste Start dauert
+   ein paar Minuten - das ist normal und passiert nur einmal.
+
+3. OFSModMenu.dll in den Ordner "Mods" im Spielverzeichnis kopieren:
+   ...\steamapps\common\Ore Factory Squad\Mods\
+
+4. Spiel starten, Spielstand laden, F8 druecken.
+
+
+BEDIENUNG
+---------
+
+F8               Menue oeffnen / schliessen
+Pfeil hoch/runter   Zeile waehlen
+Pfeil links/rechts  Wert aendern (gedrueckt halten wiederholt)
+Enter            Aktion ausloesen (Geld, XP, Level)
+Maus             geht auch - Klick auf einen Regler setzt den Wert direkt
+
+Solange das Menue offen ist, sind Laufen, Umsehen und Graben blockiert.
+
+
+WICHTIG
+-------
+
+* Nur im EINZELSPIELER oder als HOST benutzen. Als Gast in einer fremden
+  Lobby wirken Geld/XP/Level nicht, weil der Host darueber entscheidet.
+
+* Im Mehrspieler-Modus veraendert das Menue das Spiel fuer ALLE Mitspieler.
+  Bitte nur benutzen, wenn alle einverstanden sind.
+
+* Vorher einen Spielstand sichern. Die Spielstaende liegen unter:
+  %USERPROFILE%\AppData\LocalLow\threeW\Ore Factory Squad\Saves\
+
+* Nach einem Spiel-Update kann die Mod aufhoeren zu funktionieren. Wenn
+  irgendetwas seltsam ist: DLL aus dem Mods-Ordner entfernen, dann laeuft
+  das Spiel wieder unveraendert.
+
+
+PROBLEME
+--------
+
+Menue erscheint nicht?
+  - Erst einen Spielstand laden, im Hauptmenue gibt es nichts anzuzeigen.
+  - Log pruefen: ...\Ore Factory Squad\MelonLoader\Latest.log
+    Dort muss "OFS ModMenu ... geladen" stehen.
+
+Spiel startet nicht mehr?
+  - OFSModMenu.dll aus dem Mods-Ordner loeschen.
+  - Hilft das nicht, ueber Steam die Dateien pruefen lassen
+    (Rechtsklick auf das Spiel > Eigenschaften > Installierte Dateien).
+
+
+Gebaut gegen Ore Factory Squad Steam-Build 24304783 (Juli 2026),
+Unity 6000.3.13, MelonLoader 0.7.3.
+
+Privates Hobbyprojekt, keine Garantie. Benutzung auf eigene Gefahr.
